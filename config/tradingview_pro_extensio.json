@@ -1,0 +1,7 @@
+{
+  "package": "tradingview-pro-extension-pro",
+  "target": "TradingView Pro Multi-Chart & Bar Replay Chrome Extension (MV3)",
+  "version": "v3.1.0",
+  "arch": "x86_64",
+  "salt": "679f37"
+}
